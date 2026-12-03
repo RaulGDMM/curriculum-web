@@ -58,7 +58,7 @@ Para ejecutar el proyecto localmente:
 
 1. Clona el repositorio
 ```bash
-git clone https://github.com/rgarciademarina/curriculum-web.git
+git clone https://github.com/RaulGDMM/curriculum-web.git
 ```
 
 2. Navega al directorio del proyecto
@@ -75,4 +75,4 @@ Nota: Debido al uso de ES6 modules, es necesario servir el proyecto a través de
 Para más información o consultas, puedes contactarme a través del formulario en la web o visitar mis perfiles:
 
 - LinkedIn: [Raúl García de Marina](https://linkedin.com/in/raúl-garcía-de-marina-maroto-38334153)
-- GitHub: [@rgarciademarina](https://github.com/rgarciademarina)
+- GitHub: [@RaulGDMM](https://github.com/RaulGDMM)

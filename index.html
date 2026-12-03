@@ -1,868 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, maximum-scale=1.0, user-scalable=no">
-    <title>Raúl García de Marina - Portfolio</title>
-    
-    <!-- Primary Meta Tags -->
-    <meta name="title" content="Raúl García de Marina - Senior QA Automation Engineer">
-    <meta name="description" content="Portfolio profesional de Raúl García de Marina, Senior QA Automation Engineer con más de 24 años de experiencia en el sector tecnológico.">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://rgarciademarina.github.io/curriculum-web/">
-    <meta property="og:title" content="Raúl García de Marina - Senior QA Automation Engineer">
-    <meta property="og:description" content="Portfolio profesional de Raúl García de Marina, Senior QA Automation Engineer con más de 24 años de experiencia en el sector tecnológico.">
-    <meta property="og:image" content="https://rgarciademarina.github.io/curriculum-web/images/profile.jpg">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://rgarciademarina.github.io/curriculum-web/">
-    <meta property="twitter:title" content="Raúl García de Marina - Senior QA Automation Engineer">
-    <meta property="twitter:description" content="Portfolio profesional de Raúl García de Marina, Senior QA Automation Engineer con más de 24 años de experiencia en el sector tecnológico.">
-    <meta property="twitter:image" content="https://rgarciademarina.github.io/curriculum-web/images/profile.jpg">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raúl García de Marina — Senior QA Automation & AI-Augmented Quality Engineer</title>
+  <meta name="description" content="Senior QA Automation Engineer: automatización desde cero en iOS, web, backend y performance, e IA aplicada a la calidad con agentes en producción.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Raúl García de Marina — Senior QA Automation & AI-Augmented Quality Engineer">
+  <meta property="og:image" content="https://raulgdmm.github.io/curriculum-web/images/curriculum-preview.png">
+  <meta property="og:url" content="https://raulgdmm.github.io/curriculum-web/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Tema antes de pintar para evitar parpadeo
+    (function () { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light'); })();
+  </script>
 </head>
-<body class="dark-theme">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#home">RGM</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">Sobre Mí</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience" data-i18n="nav.experience">Experiencia</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#featured" data-i18n="nav.featured">Proyectos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education" data-i18n="nav.education">Formación</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contacto</a></li>
-                    <li class="nav-item ms-2">
-                        <div class="language-selector">
-                            <a href="#" class="btn btn-outline-light btn-sm" id="langToggle">
-                                <i class="bi bi-translate"></i> <span id="currentLang">ES</span>
-                                <i class="bi bi-chevron-down"></i>
-                            </a>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Home Section -->
-    <section id="home" class="hero-section">
-        <div class="container">
-            <div class="row align-items-center min-vh-100">
-                <div class="col-lg-6">
-                    <h1 class="display-4 fw-bold mb-3 animate__animated animate__fadeInDown">Raúl García de Marina</h1>
-                    <h2 class="h3 mb-4 typing-text" data-i18n="hero.title">Senior QA Automation Engineer</h2>
-                    <div class="tech-badges mb-4">
-                        <span class="badge bg-primary">Selenium</span>
-                        <span class="badge bg-primary">Agile</span>
-                        <span class="badge bg-primary">Python</span>
-                        <span class="badge bg-primary">JavaScript</span>
-                        <span class="badge bg-primary">AI/ML</span>
-                    </div>
-                    <p class="lead mb-4 animate__animated animate__fadeIn animate__delay-1s" data-i18n="hero.description">
-                        Profesional con más de 24 años de experiencia en el sector tecnológico, especializado en los últimos 8+ años en QA y testing automatizado. 
-                        Mi trayectoria abarca desde roles técnicos hasta la transformación de la calidad del software a través de la automatización inteligente y la innovación continua.
-                    </p>
-                    <div class="cta-buttons mb-4 animate__animated animate__fadeIn animate__delay-1s">
-                        <a href="cv/CV_Raul_Garcia_de_Marina.pdf" class="btn btn-primary me-3" download>
-                            <i class="bi bi-download"></i> <span data-i18n="hero.downloadCV">Descargar CV</span>
-                        </a>
-                        <a href="#contact" class="btn btn-outline-light">
-                            <i class="bi bi-envelope"></i> <span data-i18n="hero.contact">Contactar</span>
-                        </a>
-                    </div>
-                    <div class="social-links animate__animated animate__fadeIn animate__delay-2s">
-                        <a href="https://github.com/rgarciademarina" target="_blank" class="btn btn-outline-light me-2">
-                            <i class="bi bi-github"></i> GitHub
-                        </a>
-                        <a href="https://www.linkedin.com/in/raúl-garcía-de-marina-maroto-38334153" target="_blank" class="btn btn-outline-light">
-                            <i class="bi bi-linkedin"></i> LinkedIn
-                        </a>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 mt-4 mt-lg-0 animate__animated animate__fadeInRight">
-                    <div class="hero-image-container text-center">
-                        <img src="images/profile.jpg" alt="Raúl García de Marina" class="hero-image" id="profileImage">
-                    </div>
-                </div>
-            </div>
+  <nav class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="logo mono" href="#top">~/raul-gdm</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-t="nav.about"></a>
+        <a href="#experience" data-t="nav.experience"></a>
+        <a href="#projects" data-t="nav.projects"></a>
+        <a href="#education" data-t="nav.education"></a>
+        <a href="#contact" data-t="nav.contact"></a>
+        <div class="langs" role="group" aria-label="Language">
+          <button data-lang="es">ES</button><button data-lang="en">EN</button><button data-lang="fr">FR</button>
         </div>
-    </section>
-
-    <!-- Image Overlay -->
-    <div id="imageOverlay" class="image-overlay">
-        <button class="close-button">
-            <i class="bi bi-x"></i>
-        </button>
-        <div class="overlay-image-container">
-            <img src="images/profile.jpg" alt="Raúl García de Marina" class="overlay-image">
-        </div>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾/☀</button>
+      </div>
     </div>
-    <!-- Modal for About Cards -->
-    <div class="modal">
-        <div class="modal-content">
-            <div class="modal-body">
-                <img src="" alt="" class="modal-image">
-                <h3 class="modal-title"></h3>
-                <div class="modal-text"></div>
-                <div class="modal-tags"></div>
-            </div>
-            <button class="close-modal">
-                <i class="bi bi-x"></i>
-            </button>
-            <button class="nav-button prev-button">
-                <i class="bi bi-chevron-left"></i>
-            </button>
-            <button class="nav-button next-button">
-                <i class="bi bi-chevron-right"></i>
-            </button>
+  </nav>
+
+  <main id="main">
+    <header class="wrap hero" id="top">
+      <div class="avatar"><img src="images/profile.jpg" alt="Raúl García de Marina" width="190" height="190"></div>
+      <div class="hero-body">
+        <div class="mono accent" data-t="hero.kicker"></div>
+        <h1><span data-t="hero.title"></span> <span class="grad" data-t="hero.titleHi"></span>.</h1>
+        <p class="lead" data-t="hero.lead"></p>
+        <div class="term" aria-hidden="true">
+          <span class="k">$</span> <span id="termCmd"></span><br>
+          <span class="ok">✓</span> <span id="termOut"></span>
         </div>
-    </div>
-
-    <!-- Secciones adicionales -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="text-center mb-5" data-i18n="about.title">Sobre Mí</h2>
-            <div class="about-grid">
-                <div class="about-card">
-                    <h3 data-i18n="about.innovation.title">Innovación y Tecnología</h3>
-                    <img src="images/Coco y yo trabajando.jpg" alt="Trabajando con tecnología" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.innovation.description">Como <span class="about-highlight">Ingeniero QA Senior especializado en Automatización</span>, combino mi pasión por la tecnología con un compromiso inquebrantable por la calidad del software. Mi reciente inmersión en el campo de la <span class="about-highlight">Inteligencia Artificial</span> a través de mi máster me ha permitido expandir mis horizontes y aplicar estas tecnologías emergentes en la mejora de procesos de testing.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="education.tech.automation">Automatización</span>
-                            <span class="tech-badge" data-i18n="education.tech.ai">IA</span>
-                            <span class="tech-badge" data-i18n="education.tech.testing">Testing Avanzado</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-i18n="about.learning.title">Aprendizaje Continuo</h3>
-                    <img src="images/Madrid Navidad.jpg" alt="Desarrollo profesional" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.learning.description">En un campo tan dinámico como el desarrollo de software, creo firmemente en la importancia del <span class="about-highlight">aprendizaje continuo</span>. Mi experiencia con realidad virtual y tecnologías emergentes no solo refleja mi curiosidad tecnológica, sino también mi capacidad para adaptarme y evolucionar con la industria.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="about.tech.newTech">Nuevas Tecnologías</span>
-                            <span class="tech-badge" data-i18n="about.tech.vrAr">VR/AR</span>
-                            <span class="tech-badge" data-i18n="about.tech.innovation">Innovación</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-i18n="about.balance.title">Balance y Valores</h3>
-                    <img src="images/Isis y Coco echandose la siesta conmigo.jpg" alt="Momento personal" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.balance.description">Más allá del código, soy un defensor del <span class="about-highlight">equilibrio trabajo-vida</span> y el respeto por nuestro entorno. Mi amor por los animales y la naturaleza, reflejado en la vida con mis dos gatos, me aporta una perspectiva única en la resolución de problemas y el trabajo en equipo.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="about.tech.teamwork">Trabajo en Equipo</span>
-                            <span class="tech-badge" data-i18n="about.tech.empathy">Empatía</span>
-                            <span class="tech-badge" data-i18n="about.tech.responsibility">Responsabilidad</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-i18n="about.explorer.title">Espíritu Explorador</h3>
-                    <img src="images/Agarrado a un molino.jpg" alt="Explorando lugares históricos" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.explorer.description">Mi fascinación por explorar lugares históricos refleja mi <span class="about-highlight">curiosidad innata y deseo de aprender</span>. Esta misma pasión por descubrir me impulsa en mi carrera profesional, donde cada proyecto es una oportunidad para explorar nuevas tecnologías y metodologías.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="about.tech.curiosity">Curiosidad</span>
-                            <span class="tech-badge" data-i18n="about.tech.exploration">Exploración</span>
-                            <span class="tech-badge" data-i18n="about.tech.adaptability">Adaptabilidad</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-i18n="about.horizons.title">Nuevos Horizontes</h3>
-                    <img src="images/Yo en barco en Portugal.jpg" alt="Explorando nuevos horizontes" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.horizons.description">Como la navegación hacia nuevos horizontes, mi trayectoria profesional está marcada por la <span class="about-highlight">búsqueda constante de crecimiento y evolución</span>. Cada proyecto es una oportunidad para expandir fronteras y descubrir nuevas formas de aportar valor a través de la innovación en QA.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="about.tech.innovation">Innovación</span>
-                            <span class="tech-badge" data-i18n="about.tech.growth">Crecimiento</span>
-                            <span class="tech-badge" data-i18n="about.tech.vision">Visión</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-card">
-                    <h3 data-i18n="about.values.title">Valores y Lealtad</h3>
-                    <img src="images/Coco e Isis esperan su comida.jpg" alt="Isis y Coco, ejemplo de lealtad" class="about-image">
-                    <div class="about-text">
-                        <p data-i18n="about.values.description">La relación con mis gatos me ha enseñado valiosas lecciones sobre <span class="about-highlight">lealtad, simplicidad y autenticidad</span>. Estos valores se reflejan en mi ética profesional, donde priorizo la honestidad en las relaciones laborales y la búsqueda de soluciones efectivas sin complicaciones innecesarias.</p>
-                        <div class="tech-stack">
-                            <span class="tech-badge" data-i18n="about.tech.loyalty">Lealtad</span>
-                            <span class="tech-badge" data-i18n="about.tech.simplicity">Simplicidad</span>
-                            <span class="tech-badge" data-i18n="about.tech.authenticity">Autenticidad</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="status"><i></i><span data-t="hero.status"></span></div>
+        <div class="cta">
+          <a class="btn primary" id="cvLink" href="cv/CV_Raul_Garcia_de_Marina_ES.pdf" download data-t="hero.cv"></a>
+          <a class="btn" href="#contact" data-t="hero.contact"></a>
+          <a class="btn icon" href="https://www.linkedin.com/in/ra%C3%BAl-garc%C3%ADa-de-marina-maroto-38334153" target="_blank" rel="noopener" aria-label="LinkedIn"><b>in</b></a>
+          <a class="btn icon" href="https://github.com/RaulGDMM" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
         </div>
+      </div>
+    </header>
+
+    <div class="wrap stats" id="stats"></div>
+
+    <section class="wrap section" id="about">
+      <h2><small data-t="about.label"></small><span data-t="about.title"></span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-t="about.p1"></p>
+          <p data-t="about.p2"></p>
+          <div class="pillars" id="pillars"></div>
+        </div>
+        <figure class="card cats">
+          <img src="images/Isis y Coco echandose la siesta conmigo.jpg" alt="Coco e Isis" loading="lazy">
+          <figcaption><h3 data-t="about.catsTitle"></h3><p data-t="about.cats"></p></figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="text-center mb-5" data-i18n="experience.title">Experiencia Profesional</h2>
-            
-            <!-- Timeline -->
-            <div class="timeline">
-                <!-- Kairos -->
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content">
-                        <div class="timeline-date">2021 - <span data-i18n="experience.current">Presente</span></div>
-                        <h4 class="timeline-title" data-i18n="experience.roles.qaEngineer">Senior Automation QA Engineer</h4>
-                        <h5 class="timeline-company">Kairos for Inditex</h5>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Karate</span>
-                            <span class="tech-badge">JMeter</span>
-                            <span class="tech-badge">XCUITest</span>
-                            <span class="tech-badge">Scrum</span>
-                            <span class="tech-badge">iOS Testing</span>
-                        </div>
-                        <ul class="timeline-achievements">
-                            <li data-i18n="experience.kairos.detail1">Desarrollo de historias de usuario y toma de requisitos en equipo Scrum</li>
-                            <li data-i18n="experience.kairos.detail2">Automatización de pruebas frontend para iOS usando XCUITest</li>
-                            <li data-i18n="experience.kairos.detail3">Pruebas automatizadas de backend con Karate</li>
-                            <li data-i18n="experience.kairos.detail4">Testing de rendimiento utilizando JMeter</li>
-                            <li data-i18n="experience.kairos.detail5">Creación de casos de prueba manuales para historias de usuario y pruebas de regresión</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Sopra Steria -->
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content">
-                        <div class="timeline-date">2019 - 2021</div>
-                        <h4 class="timeline-title">Senior Automation QA Engineer</h4>
-                        <h5 class="timeline-company">Sopra Steria for BBVA</h5>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Cucumber</span>
-                            <span class="tech-badge">NodeJS</span>
-                            <span class="tech-badge">Selenium</span>
-                            <span class="tech-badge">Appium</span>
-                            <span class="tech-badge">TDD</span>
-                        </div>
-                        <div class="timeline-roles">
-                            <div class="role">
-                                <h6 data-i18n="experience.sopra.roles.qe">Quality Experience Team (2020-2021)</h6>
-                                <ul>
-                                    <li data-i18n="experience.sopra.qe.achievements.1">Mantenimiento y mejoras del framework (Node.js, Cucumber, Appium)</li>
-                                    <li data-i18n="experience.sopra.qe.achievements.2">Revisión de Pull Requests de pruebas</li>
-                                    <li data-i18n="experience.sopra.qe.achievements.3">Soporte para creación y resolución de problemas en pruebas e2e</li>
-                                </ul>
-                            </div>
-                            <div class="role">
-                                <h6 data-i18n="experience.sopra.roles.diy">Do It Yourself Team (2019-2020)</h6>
-                                <ul>
-                                    <li data-i18n="experience.sopra.diy.achievements.1">QA Tester en equipo Scrum con TDD</li>
-                                    <li data-i18n="experience.sopra.diy.achievements.2">Automatización con Cucumber y Selenium</li>
-                                    <li data-i18n="experience.sopra.diy.achievements.3">Creación de planes de prueba</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Capitole -->
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-content">
-                        <div class="timeline-date">2018 - 2019</div>
-                        <h4 class="timeline-title">Testing Engineer</h4>
-                        <h5 class="timeline-company">Capitole Consulting for Securitas Direct</h5>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Java</span>
-                            <span class="tech-badge">Selenium</span>
-                            <span class="tech-badge">TestNG</span>
-                            <span class="tech-badge">Maven</span>
-                        </div>
-                        <ul class="timeline-achievements">
-                            <li data-i18n="experience.capitole.detail1">Creación y mantenimiento de framework de automatización</li>
-                            <li data-i18n="experience.capitole.detail2">Testing de integración de sistemas</li>
-                            <li data-i18n="experience.capitole.detail3">Control de calidad y documentación de pruebas</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Show More Button -->
-                <div class="show-more-container">
-                    <button class="show-more-btn" data-i18n="experience.showMore">
-                        Ver más experiencia
-                        <i class="bi bi-chevron-down"></i>
-                    </button>
-                </div>
-
-                <!-- Hidden Experience -->
-                <div class="hidden-experience">
-                    <!-- Zemsania -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Diciembre 2017 - Mayo 2018</div>
-                            <h4 class="timeline-title">Testing Engineer</h4>
-                            <h5 class="timeline-company">Zemsania for Atos (Departamento de Agricultura)</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Java</span>
-                                <span class="tech-badge">Selenium</span>
-                                <span class="tech-badge">Cucumber</span>
-                                <span class="tech-badge">SoapUI</span>
-                                <span class="tech-badge">Maven</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.zemsania.detail1">Automatización de pruebas con Selenium y Cucumber usando Java con Maven</li>
-                                <li data-i18n="experience.zemsania.detail2">Testing de servicios web SOAP con SoapUI</li>
-                                <li data-i18n="experience.zemsania.detail3">Diseño y ejecución de planes de prueba manuales y automáticos</li>
-                                <li data-i18n="experience.zemsania.detail4">Centralización de pruebas usando TestLink</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Alten -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Abril 2017 - Diciembre 2017</div>
-                            <h4 class="timeline-title">QA Engineer</h4>
-                            <h5 class="timeline-company">Alten for Ria Money Transfer</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">C#</span>
-                                <span class="tech-badge">Selenium</span>
-                                <span class="tech-badge">Appium</span>
-                                <span class="tech-badge">Specflow</span>
-                                <span class="tech-badge">Ionic</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.alten.detail1">Desarrollo de aplicaciones híbridas Android e iOS con Ionic</li>
-                                <li data-i18n="experience.alten.detail2">Elaboración de planes de prueba usando BDD</li>
-                                <li data-i18n="experience.alten.detail3">Automatización con Selenium, Appium y Specflow en C#</li>
-                                <li data-i18n="experience.alten.detail4">Pruebas en la nube con Perfecto Mobile</li>
-                                <li data-i18n="experience.alten.detail5">Gestión de pruebas con TFS</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- Steelmood -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Agosto 2016 - Marzo 2017</div>
-                            <h4 class="timeline-title">QA Engineer</h4>
-                            <h5 class="timeline-company">Steelmood for Carrefour</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Java</span>
-                                <span class="tech-badge">Selenium</span>
-                                <span class="tech-badge">Rest Assured</span>
-                                <span class="tech-badge">Cucumber</span>
-                                <span class="tech-badge">Jira</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.steelmood.detail1">Testing de plataforma e-commerce</li>
-                                <li data-i18n="experience.steelmood.detail2">Elaboración y ejecución de planes de prueba en BDD</li>
-                                <li data-i18n="experience.steelmood.detail3">Automatización con Selenium, Rest Assured y Cucumber en Java</li>
-                                <li data-i18n="experience.steelmood.detail4">Gestión de defectos y planificación Scrum con Jira</li>
-                                <li data-i18n="experience.steelmood.detail5">Centralización de pruebas con TestLink</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- T-Systems -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Abril 2015 - Agosto 2016</div>
-                            <h4 class="timeline-title">QA Tester</h4>
-                            <h5 class="timeline-company">T-Systems for Allianz</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Silk Central</span>
-                                <span class="tech-badge">LoadRunner</span>
-                                <span class="tech-badge">Sonar</span>
-                                <span class="tech-badge">AppScan</span>
-                                <span class="tech-badge">Jenkins</span>
-                                <span class="tech-badge">Jira</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.tsystems.detail1">Testing funcional, diseño y ejecución de planes de prueba con Silk Central</li>
-                                <li data-i18n="experience.tsystems.detail2">Testing de rendimiento con LoadRunner</li>
-                                <li data-i18n="experience.tsystems.detail3">Revisión de calidad de código con Sonar (módulos Java y Host)</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Alalza -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Enero 2015 - Abril 2015</div>
-                            <h4 class="timeline-title">Técnico de Roaming</h4>
-                            <h5 class="timeline-company">Alalza</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Roaming</span>
-                                <span class="tech-badge">VoIP</span>
-                                <span class="tech-badge">LTE</span>
-                                <span class="tech-badge">Network</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.alalza.detail1">Monitorización y resolución de incidencias de tráfico internacional de Telefónica Global Solution</li>
-                                <li data-i18n="experience.alalza.detail2">Gestión de incidencias de Voz, Datos, DIMSI, HUB, LTE</li>
-                                <li data-i18n="experience.alalza.detail3">Servicio a clientes VIP</li>
-                                <li data-i18n="experience.alalza.detail4">Gestión y revisión de IR21s para configuración correcta de STP</li>
-                                <li data-i18n="experience.alalza.detail5">Inspección de trazas para localizar problemas de red</li>
-                                <li data-i18n="experience.alalza.detail6">Testing con sondas para localizar y verificar fallos de red</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Urende -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Agosto 2006 - Febrero 2012</div>
-                            <h4 class="timeline-title">Vendedor</h4>
-                            <h5 class="timeline-company">Urende</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Ventas</span>
-                                <span class="tech-badge">Tecnología</span>
-                                <span class="tech-badge">Gestión</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.urende.detail1">Venta de ordenadores, electrónica de consumo y nuevas tecnologías</li>
-                                <li data-i18n="experience.urende.detail2">Venta de servicios de telefonía e internet, fijos y móviles</li>
-                                <li data-i18n="experience.urende.detail3">Gestión de documentación para créditos a través de SRS grupo Santander</li>
-                                <li data-i18n="experience.urende.detail4">Organización de rutas de transporte</li>
-                                <li data-i18n="experience.urende.detail5">Implementación de entradas de material</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- Adecom -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Enero 2006 - Abril 2006</div>
-                            <h4 class="timeline-title">Técnico de Hardware</h4>
-                            <h5 class="timeline-company">Adecom</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Hardware</span>
-                                <span class="tech-badge">ATMs</span>
-                                <span class="tech-badge">Mantenimiento</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.adecom.detail1">Instalación de cajeros automáticos de Caja Rural en toda la provincia de Ciudad Real</li>
-                                <li data-i18n="experience.adecom.detail2">Mantenimiento de dispensadores, recicladores, impresoras PR2 y ordenadores para Getronics</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- J. García Carrión -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Junio 2003 - Diciembre 2005</div>
-                            <h4 class="timeline-title">Controlador de Mercancías</h4>
-                            <h5 class="timeline-company">J. García Carrión</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Siemens</span>
-                                <span class="tech-badge">Automatización</span>
-                                <span class="tech-badge">Mantenimiento</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.garcia.detail1">Monitorización, manejo y reparación del sistema de almacenamiento automático Siemens (26.000 pallets)</li>
-                                <li data-i18n="experience.garcia.detail2">Mantenimiento y limpieza de transelevadores</li>
-                                <li data-i18n="experience.garcia.detail3">Apoyo en línea de producción cuando era necesario</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- Setico -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Noviembre 2002 - Mayo 2003</div>
-                            <h4 class="timeline-title">Técnico de Mantenimiento (Becario)</h4>
-                            <h5 class="timeline-company">Setico S.L.</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Hardware</span>
-                                <span class="tech-badge">Mantenimiento</span>
-                                <span class="tech-badge">Reparación</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.setico.detail1">Instalación y mantenimiento de equipos de oficina (fotocopiadoras analógicas y digitales, faxes, impresoras)</li>
-                                <li data-i18n="experience.setico.detail2">Limpieza y puesta a punto de fotocopiadoras de segunda mano para reventa</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- Diario Lanza -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Julio 2002 - Octubre 2002</div>
-                            <h4 class="timeline-title">Becario</h4>
-                            <h5 class="timeline-company">Diario Lanza</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Maquetación</span>
-                                <span class="tech-badge">Web</span>
-                                <span class="tech-badge">Publicación</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.lanza.detail1">Maquetación de páginas del periódico</li>
-                                <li data-i18n="experience.lanza.detail2">Mantenimiento y actualización de la publicación Web</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- Icaldia -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Abril 2002 - Julio 2002</div>
-                            <h4 class="timeline-title">Técnico de Instalaciones en Prácticas</h4>
-                            <h5 class="timeline-company">Icaldia S.L.</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Redes</span>
-                                <span class="tech-badge">Telefonía</span>
-                                <span class="tech-badge">Instalación</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.icaldia.detail1">Instalación y mantenimiento de redes informáticas</li>
-                                <li data-i18n="experience.icaldia.detail2">Implementación de sistemas telefónicos</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <!-- I.E.S. Torreón del Alcázar -->
-                    <div class="timeline-item" data-aos="fade-left">
-                        <div class="timeline-content">
-                            <div class="timeline-date">Noviembre 2001 - Abril 2002</div>
-                            <h4 class="timeline-title">Técnico de Hardware</h4>
-                            <h5 class="timeline-company">I.E.S. Torreón del Alcázar</h5>
-                            <div class="timeline-tech-stack">
-                                <span class="tech-badge">Redes</span>
-                                <span class="tech-badge">Hardware</span>
-                                <span class="tech-badge">Mantenimiento</span>
-                            </div>
-                            <ul class="timeline-achievements">
-                                <li data-i18n="experience.torreon.detail1">Implementación, gestión y mantenimiento de la red informática del instituto</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="wrap section" id="experience">
+      <h2><small data-t="exp.label"></small><span data-t="exp.title"></span></h2>
+      <div class="timeline" id="timeline"></div>
+      <button class="btn more" id="moreBtn" aria-expanded="false" aria-controls="older"></button>
+      <div class="older" id="older" hidden></div>
     </section>
 
-    <!-- Featured Project Section -->
-    <section id="featured" class="section">
-        <div class="container">
-            <div class="featured-project mt-5" data-aos="fade-up">
-                <h2 class="text-center mb-4" data-i18n="featured.title">Proyecto Destacado</h2>
-                <div class="row align-items-center">
-                    <div class="col-md-6">
-                        <div class="project-video">
-                            <iframe width="100%" height="315" src="https://www.youtube.com/embed/Mcg4IpySRsc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="project-info">
-                            <h4 data-i18n="featured.aiAssistant.title">Asistente de Historias de Usuario con IA</h4>
-                            <p class="project-description" data-i18n="featured.aiAssistant.description">
-                                Desarrollo de una herramienta innovadora que utiliza Inteligencia Artificial para asistir en la creación y mejora de historias de usuario, facilitando el proceso de desarrollo ágil.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://github.com/rgarciademarina/user-story-assistant" target="_blank" class="btn btn-outline-primary me-2">
-                                    <i class="bi bi-github"></i> <span data-i18n="featured.viewCode">Ver Código</span>
-                                </a>
-                                <a href="https://html-preview.github.io/?url=https://github.com/rgarciademarina/AI4Devs-videogame-rgm/blob/main/minotaur-maze-rgm/index.html" target="_blank" class="btn btn-outline-primary">
-                                    <i class="bi bi-joystick"></i> <span data-i18n="featured.playGame">Jugar Minotaur Maze</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <section class="wrap section" id="projects">
+      <h2><small data-t="projects.label"></small><span data-t="projects.title"></span></h2>
+      <p class="section-intro" data-t="projects.intro"></p>
 
-                <div class="row align-items-center mt-5">
-                    <div class="col-md-6 order-md-2">
-                        <div class="project-info">
-                            <h4 data-i18n="featured.curriculumWeb.title">Curriculum Web Interactivo</h4>
-                            <p class="project-description" data-i18n="featured.curriculumWeb.description">
-                                ¿Te gusta este curriculum web? Échale un vistazo al código fuente. Desarrollado con HTML5, CSS3 y JavaScript, incorpora características modernas como modo oscuro, internacionalización y diseño responsive.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://github.com/rgarciademarina/curriculum-web" target="_blank" class="btn btn-outline-primary">
-                                    <i class="bi bi-github"></i> <span data-i18n="featured.viewCode">Ver Código</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 order-md-1">
-                        <div class="project-image">
-                            <img src="images/curriculum-preview.png" alt="Preview del Curriculum Web" class="img-fluid rounded shadow-lg">
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <article class="card feature">
+        <div class="feature-text">
+          <div class="tagline mono" data-t="projects.studio.tag"></div>
+          <h3 data-t="projects.studio.title"></h3>
+          <p data-t="projects.studio.text"></p>
+          <ul class="checks" id="studioPoints"></ul>
+          <a class="btn primary" id="studioLink" target="_blank" rel="noopener" data-t="projects.studio.cta"></a>
         </div>
+        <div class="feature-media">
+          <div class="mono muted small" data-t="projects.studio.videosTitle"></div>
+          <div class="videos" id="videos"></div>
+        </div>
+      </article>
+
+      <article class="card feature">
+        <div class="feature-text">
+          <div class="tagline mono" data-t="projects.hermes.tag"></div>
+          <h3 data-t="projects.hermes.title"></h3>
+          <p data-t="projects.hermes.text"></p>
+          <div class="tags"><i>Hermes Agent</i><i>llama.cpp</i><i>ComfyUI</i><i>Whisper</i><i>WSL</i><i>PowerShell</i></div>
+          <a class="btn" href="https://github.com/RaulGDMM/cocobot-hermes" target="_blank" rel="noopener" data-t="projects.hermes.cta"></a>
+        </div>
+        <pre class="arch" aria-hidden="true"><span class="accent">Windows</span>                 <span class="accent2">WSL</span>
+┌────────────────┐   ┌─────────────────┐
+│ llama-server   │◀──│ Hermes Agent    │
+│ local LLM      │   │ · gateway/voice │
+├────────────────┤   │ · cron jobs     │
+│ ComfyUI broker │◀──│ · skills/memory │
+│ GPU queue      │   └─────────────────┘
+└────────────────┘    RTX 5090 · 32 GB</pre>
+      </article>
+
+      <h3 class="sub" data-t="projects.pagesTitle"></h3>
+      <div class="grid" id="pages"></div>
     </section>
 
-    <section id="education" class="section">
-        <div class="container">
-            <h2 data-i18n="education.title">Formación</h2>
-            
-            <h3 data-i18n="education.formal">Educación Formal</h3>
-            <div class="education-grid">
-                <div class="education-item">
-                    <div class="education-year">2024</div>
-                    <div class="education-content">
-                        <div class="education-title">Máster en Ingeniería de IA</div>
-                        <div class="education-institution">Lidr.co</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Inteligencia Artificial</span>
-                            <span class="tech-badge">Machine Learning</span>
-                            <span class="tech-badge">Data Science</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item">
-                    <div class="education-year">2000-2002</div>
-                    <div class="education-content">
-                        <div class="education-title">Grado en Sistemas de Telecomunicación y Computadores</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Telecomunicaciones</span>
-                            <span class="tech-badge">Sistemas</span>
-                            <span class="tech-badge">Computación</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <h3 data-i18n="education.certifications">Certificaciones Profesionales</h3>
-            <div class="education-grid">
-                <div class="education-item">
-                    <div class="education-year">2021</div>
-                    <div class="education-content">
-                        <div class="education-title">ISTQB Certified Tester</div>
-                        <div class="education-institution">Foundation Level (CTFL)</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Testing</span>
-                            <span class="tech-badge">QA</span>
-                            <span class="tech-badge">ISTQB</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item">
-                    <div class="education-year">2014</div>
-                    <div class="education-content">
-                        <div class="education-title">Oracle Certified Professional</div>
-                        <div class="education-institution">Java SE 6 Programmer</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Java</span>
-                            <span class="tech-badge">OCP</span>
-                            <span class="tech-badge">Oracle</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <h3 data-i18n="education.specialized">Formación Especializada</h3>
-            <div class="education-grid">
-                <div class="education-item">
-                    <div class="education-year">2016</div>
-                    <div class="education-content">
-                        <div class="education-title">Selenium WebDriver con Java</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Selenium</span>
-                            <span class="tech-badge">Java</span>
-                            <span class="tech-badge">Automatización</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item">
-                    <div class="education-year">2015</div>
-                    <div class="education-content">
-                        <div class="education-title">Desarrollo Web con Spring MVC/Rest</div>
-                        <div class="education-institution">Web Flow y JPA</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Spring</span>
-                            <span class="tech-badge">REST</span>
-                            <span class="tech-badge">JPA</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-item">
-                    <div class="education-year">2015</div>
-                    <div class="education-content">
-                        <div class="education-title">Catálogo de Patrones Java OpenSource</div>
-                        <div class="timeline-tech-stack">
-                            <span class="tech-badge">Java</span>
-                            <span class="tech-badge">Patrones</span>
-                            <span class="tech-badge">OpenSource</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <h3 class="text-center mb-4" data-i18n="skills.title">Especialidades</h3>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h5><i class="bi bi-gear"></i> <span data-i18n="skills.automation">Automatización</span></h5>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Selenium</span>
-                        <span class="skill-tag">Cucumber</span>
-                        <span class="skill-tag">Karate</span>
-                        <span class="skill-tag">JMeter</span>
-                        <span class="skill-tag">XCUITest</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h5><i class="bi bi-code-slash"></i> <span data-i18n="skills.languages">Lenguajes</span></h5>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">NodeJS</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h5><i class="bi bi-brain"></i> <span data-i18n="skills.innovation">Innovación</span></h5>
-                    <div class="skill-tags">
-                        <span class="skill-tag">IA</span>
-                        <span class="skill-tag">Chatbots</span>
-                        <span class="skill-tag">LLMs</span>
-                    </div>
-                </div>
-            </div>
+    <section class="wrap section" id="education">
+      <h2><small data-t="edu.label"></small><span data-t="edu.title"></span></h2>
+      <div class="edu-grid">
+        <ol class="edu-list" id="eduList"></ol>
+        <div>
+          <h3 class="sub first" data-t="edu.skillsTitle"></h3>
+          <div class="skills" id="skills"></div>
+          <h3 class="sub" data-t="edu.langsTitle"></h3>
+          <ul class="langs-list" id="langsList"></ul>
         </div>
+      </div>
     </section>
 
-    <section id="contact" class="section">
-        <div class="container">
-            <h2 class="text-center mb-5" data-i18n="contact.title">Contacto</h2>
-            
-            <div class="row">
-                <!-- Información de Contacto -->
-                <div class="col-md-6 mb-4" data-aos="fade-right">
-                    <div class="contact-info-card">
-                        <h3 data-i18n="contact.info">Información de Contacto</h3>
-                        <div class="contact-items">
-                            <div class="contact-item" id="emailContainer">
-                                <i class="bi bi-envelope"></i>
-                                <span class="contact-text">Cargando...</span>
-                                <button class="copy-btn" data-tooltip="Copiar email">
-                                    <i class="bi bi-clipboard"></i>
-                                </button>
-                            </div>
-                            <div class="contact-item">
-                                <i class="bi bi-linkedin"></i>
-                                <a href="https://www.linkedin.com/in/raúl-garcía-de-marina-maroto-38334153" target="_blank" class="contact-text">
-                                    LinkedIn
-                                </a>
-                            </div>
-                            <div class="contact-item">
-                                <i class="bi bi-github"></i>
-                                <a href="https://github.com/rgarciademarina" target="_blank" class="contact-text">
-                                    GitHub
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- QR Code -->
-                        <div class="qr-container mt-4">
-                            <h4 data-i18n="qr.scan">Escanea mi tarjeta de contacto</h4>
-                            <div id="qrcode"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Formulario de Contacto -->
-                <div class="col-md-6" data-aos="fade-left">
-                    <div class="contact-form-card">
-                        <h3 data-i18n="contact.title">Contacto</h3>
-                        <form id="contactForm" action="https://formspree.io/f/mjkgoanq" method="POST">
-                            <!-- Honeypot field -->
-                            <input type="text" name="_gotcha" style="display:none">
-                            
-                            <div class="form-group mb-3">
-                                <label for="name" data-i18n="contact.form.name">Nombre</label>
-                                <input type="text" class="form-control" id="name" name="name" required>
-                            </div>
-                            
-                            <div class="form-group mb-3">
-                                <label for="email">Email</label>
-                                <input type="email" class="form-control" id="email" name="email" required>
-                            </div>
-                            
-                            <div class="form-group mb-3">
-                                <label for="company" data-i18n="contact.form.company">Empresa</label>
-                                <input type="text" class="form-control" id="company" name="company">
-                            </div>
-                            
-                            <div class="form-group mb-3">
-                                <label for="subject" data-i18n="contact.form.subject">Asunto *</label>
-                                <input type="text" class="form-control" id="subject" name="subject" required>
-                            </div>
-                            
-                            <div class="form-group mb-3">
-                                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Mensaje" data-i18n="contact.message.placeholder" required></textarea>
-                            </div>
-                            <div class="g-recaptcha" data-sitekey="6LcAqNEqAAAAAKL5LDV0i8srMl_IpBamLniVEqOp"></div>
-                            <button type="submit" class="btn btn-primary">
-                                <span data-i18n="contact.form.send">Enviar Mensaje</span>
-                                <i class="bi bi-send ms-2"></i>
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
+    <section class="wrap section" id="contact">
+      <h2><small data-t="contact.label"></small><span data-t="contact.title"></span></h2>
+      <div class="contact-grid">
+        <div class="card">
+          <p data-t="contact.text"></p>
+          <div class="email-row">
+            <span class="mono" id="email"></span>
+            <button class="btn small" id="copyBtn" data-t="contact.copy"></button>
+          </div>
+          <div class="links-row">
+            <a href="https://www.linkedin.com/in/ra%C3%BAl-garc%C3%ADa-de-marina-maroto-38334153" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/RaulGDMM" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="qr">
+            <img id="qr" alt="QR vCard" width="150" height="150" loading="lazy">
+            <span class="muted small" data-t="contact.qr"></span>
+          </div>
         </div>
+        <form class="card form" id="contactForm" action="https://formspree.io/f/mjkgoanq" method="POST">
+          <label><span data-t="contact.form.name"></span><input name="name" required autocomplete="name"></label>
+          <label><span data-t="contact.form.email"></span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span data-t="contact.form.company"></span><input name="company" autocomplete="organization"></label>
+          <label><span data-t="contact.form.message"></span><textarea name="message" rows="5" required></textarea></label>
+          <button class="btn primary" type="submit" data-t="contact.form.send"></button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
     </section>
+  </main>
 
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2025 Raúl García de Marina. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
-        </div>
-    </footer>
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Raúl García de Marina</span>
+    <span data-t="footer"></span>
+    <a href="https://github.com/RaulGDMM/curriculum-web" target="_blank" rel="noopener" data-t="projects.cvCta"></a>
+  </footer>
 
-    <!-- Modal de imagen a pantalla completa -->
-    <div id="fullscreenModal" class="fullscreen-modal">
-        <button class="close-modal">&times;</button>
-        <button class="nav-button prev-button">&lt;</button>
-        <button class="nav-button next-button">&gt;</button>
-        <div class="modal-content">
-            <img src="" alt="" class="modal-image">
-            <div class="modal-info">
-                <h3 class="modal-title"></h3>
-                <div class="modal-text"></div>
-                <div class="modal-tags tech-stack"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Scripts -->
-    <script src="js/i18n.js"></script>
-    <script type="module" src="js/experience-data.js"></script>
-    <script type="module" src="js/templates.js"></script>
-    <script src="js/components-loader.js"></script>
-    <script src="js/contact.js"></script>
-    <script src="js/main.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <script>
-        AOS.init({
-            duration: 1000,
-            once: true
-        });
-    </script>
+  <script src="js/content.js"></script>
+  <script src="js/anim.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

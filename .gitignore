@@ -27,3 +27,7 @@ yarn-error.log*
 .cache/
 .temp/
 *.log
+
+# Bocetos de diseño
+sketches/
+

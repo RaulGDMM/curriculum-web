@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV — Raúl García de Marina</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:11mm 13mm 10mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:9.3pt/1.4 Inter,sans-serif;color:#0e1726;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.mono{font-family:"JetBrains Mono",monospace}
+a{color:#0d9488;text-decoration:none}
+header{display:flex;gap:16px;align-items:center;padding-bottom:10px;border-bottom:2px solid #0d9488}
+header img{width:76px;height:76px;border-radius:50%;object-fit:cover}
+h1{font:700 21pt/1.1 "Space Grotesk",sans-serif}
+.role{font:600 11pt "Space Grotesk",sans-serif;color:#4f46e5;margin-top:2px}
+.contact{font-size:8.4pt;color:#5a667a;margin-top:4px}
+.contact span+span::before{content:" · "}
+.summary{margin:10px 0 4px;font-size:9.8pt}
+.stats{display:flex;gap:8px;margin:8px 0 2px}
+.stats div{flex:1;border:1px solid #dde3ec;border-radius:6px;padding:5px 8px}
+.stats b{font:700 13pt "Space Grotesk",sans-serif;color:#0d9488;display:block;line-height:1.1}
+.stats span{font-size:7.6pt;color:#5a667a;line-height:1.2;display:block}
+h2{break-after:avoid;font:700 11.5pt "Space Grotesk",sans-serif;color:#0d9488;text-transform:uppercase;letter-spacing:.06em;margin:10px 0 5px;border-bottom:1px solid #dde3ec;padding-bottom:2px}
+.job{margin-bottom:8px;break-inside:avoid}
+.job-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.job h3{font:700 10.5pt "Space Grotesk",sans-serif}
+.job .co{color:#4f46e5;font-weight:600}
+.date{font:8pt "JetBrains Mono",monospace;color:#5a667a;white-space:nowrap}
+.client{margin-top:4px}
+.client h4{font:600 9.6pt Inter,sans-serif;display:flex;justify-content:space-between}
+ul{padding-left:14px;margin-top:2px}
+li{margin-bottom:1.5px}
+li::marker{color:#0d9488}
+.stack{font:7.8pt "JetBrains Mono",monospace;color:#5a667a;margin-top:2px}
+.early{columns:2;column-gap:18px;font-size:8.6pt}
+.early div{break-inside:avoid;margin-bottom:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.edu div{display:grid;grid-template-columns:58px 1fr;gap:6px;margin-bottom:3px;font-size:9pt}
+.skills div{margin-bottom:3px;font-size:9pt}.skills b{display:inline-block;min-width:96px}
+.proj{break-inside:avoid;margin-bottom:5px}
+.proj b{font-family:"Space Grotesk",sans-serif}
+.vision{background:#f0fdfa;border-left:3px solid #0d9488;padding:7px 10px;font-size:9.2pt;margin-top:4px}
+</style>
+</head>
+<body>
+<header>
+  <img src="../images/profile.jpg" alt="">
+  <div>
+    <h1>Raúl García de Marina Maroto</h1>
+    <div class="role">Senior QA Automation &amp; AI-Augmented Quality Engineer</div>
+    <div class="contact"><span id="mail"></span><span><a href="https://raulgdmm.github.io/curriculum-web/">raulgdmm.github.io/curriculum-web</a></span><span><a href="https://www.linkedin.com/in/ra%C3%BAl-garc%C3%ADa-de-marina-maroto-38334153">LinkedIn</a></span><span><a href="https://github.com/RaulGDMM">github.com/RaulGDMM</a></span><span id="loc"></span></div>
+  </div>
+</header>
+<p class="summary" id="summary"></p>
+<div class="stats" id="stats"></div>
+<h2 id="hExp"></h2><div id="exp"></div>
+<div id="early"></div>
+<h2 id="hProj"></h2><div id="proj"></div>
+<div class="two">
+  <div><h2 id="hEdu"></h2><div class="edu" id="edu"></div></div>
+  <div><h2 id="hSkills"></h2><div class="skills" id="skills"></div><h2 id="hLangs"></h2><div class="skills" id="langs"></div></div>
+</div>
+<h2 id="hVision"></h2><div class="vision" id="vision"></div>
+
+<script src="../js/content.js"></script>
+<script>
+const lang = new URLSearchParams(location.search).get('lang') || 'es';
+const c = CONTENT[lang];
+const esc = (s) => String(s).replace(/[&<>]/g, (x) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[x]));
+const fmt = (d) => d ? `${MONTHS[lang][d[1] - 1]} ${d[0]}` : c.exp.current;
+const per = (m) => `${fmt(m.from)} – ${fmt(m.to)}`;
+const L = {
+  es: { loc: 'Ciudad Real, España · remoto/híbrido', proj: 'Proyectos personales destacados', vision: 'Visión profesional', more: 'Trayectoria anterior' },
+  en: { loc: 'Ciudad Real, Spain · remote/hybrid', proj: 'Selected personal projects', vision: 'Professional vision', more: 'Earlier career' },
+  fr: { loc: 'Ciudad Real, Espagne · télétravail/hybride', proj: 'Projets personnels', vision: 'Vision professionnelle', more: 'Parcours antérieur' }
+}[lang];
+document.documentElement.lang = lang;
+document.getElementById('mail').textContent = ['raulgarciademarina', 'yahoo.es'].join('@');
+document.getElementById('loc').textContent = L.loc;
+document.getElementById('summary').textContent = c.hero.lead;
+document.getElementById('stats').innerHTML = c.stats.map(([n, l]) => `<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('');
+document.getElementById('hExp').textContent = c.exp.title;
+document.getElementById('exp').innerHTML = EXPERIENCE_META.map((m) => {
+  const it = c.exp.items[m.id];
+  const body = it.clients
+    ? `<div>${esc(it.intro)}</div>` + it.clients.map((cl) => `<div class="client"><h4><span>${esc(cl.name)}</span><span class="date">${esc(cl.period)}</span></h4><ul>${cl.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul></div>`).join('')
+    : `<ul>${it.bullets.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>`;
+  return `<div class="job"><div class="job-head"><h3>${esc(it.role)} · <span class="co">${esc(it.company)}</span></h3><span class="date">${esc(per(m))}</span></div>${body}<div class="stack">${m.stack.join(' · ')}</div></div>`;
+}).join('');
+document.getElementById('early').innerHTML = `<div class="job"><h3 style="font:700 10pt 'Space Grotesk'">${esc(c.exp.early)}</h3><div class="early">` +
+  EARLY_META.map((m) => { const [r, co] = c.exp.earlyItems[m.id]; return `<div><span class="date">${esc(per(m))}</span> — <b>${esc(r)}</b>, ${esc(co)}</div>`; }).join('') + '</div></div>';
+document.getElementById('hProj').textContent = L.proj;
+const p = c.projects;
+const pageNames = PAGES_META.map((x) => c.projects.pages[x.id][0]).join(' · ');
+document.getElementById('proj').innerHTML =
+  `<div class="proj"><b>${esc(p.studio.title)}</b> — ${esc(p.studio.text)} <a href="${LINKS.pages}local-ai-studio/">raulgdmm.github.io/cocobot-pages/pages/local-ai-studio</a></div>` +
+  `<div class="proj"><b>${esc(p.studio.videosTitle)}:</b> ${VIDEOS.map((v) => `${esc(p.videos[v.key][0])} (<a href="https://youtu.be/${v.id}">youtu.be/${v.id}</a>)`).join(' · ')}</div>` +
+  `<div class="proj"><b>${esc(p.hermes.title)}</b> — ${esc(p.hermes.text)} <a href="${LINKS.hermesRepo}">github.com/RaulGDMM/cocobot-hermes</a></div>` +
+  `<div class="proj"><b>${esc(p.pagesTitle)}:</b> ${esc(pageNames)}.</div>`;
+document.getElementById('hEdu').textContent = c.edu.title;
+document.getElementById('edu').innerHTML = c.edu.items.map(([y, t, o]) => `<div><span class="date">${esc(y)}</span><span><b>${esc(t)}</b>${o ? ' · ' + esc(o) : ''}</span></div>`).join('');
+document.getElementById('hSkills').textContent = c.edu.skillsTitle;
+document.getElementById('skills').innerHTML = c.edu.skills.map(([g, l]) => `<div><b>${esc(g)}</b> ${esc(l.join(' · '))}</div>`).join('');
+document.getElementById('hLangs').textContent = c.edu.langsTitle;
+document.getElementById('langs').innerHTML = c.edu.langs.map(([l, v]) => `<div><b>${esc(l)}</b> ${esc(v)}</div>`).join('');
+document.getElementById('hVision').textContent = L.vision;
+document.getElementById('vision').textContent = c.about.p1 + ' ' + c.about.p2;
+</script>
+</body>
+</html>
